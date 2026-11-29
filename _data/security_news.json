@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:11:22Z",
+ "updated": "2026-11-29T14:14:51Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,66 @@
   }
  ],
  "items": [
+  {
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/33544",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-11-29T09:24:12Z",
+   "excerpt": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+   "topics": []
+  },
+  {
+   "title": "YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/33542",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-11-29T09:23:32Z",
+   "excerpt": "YARA-X';s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+   "topics": []
+  },
+  {
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/33540",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-11-29T09:21:14Z",
+   "excerpt": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-11-29T08:30:58Z",
+   "excerpt": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.",
+   "topics": []
+  },
+  {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-28T17:45:59Z",
+   "excerpt": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-28T15:32:49Z",
+   "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. …",
+   "topics": [
+    "malware"
+   ]
+  },
   {
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -1694,74 +1754,6 @@
    "excerpt": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers. The activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a guest to…",
    "topics": [
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-   "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-23T12:28:09Z",
-   "excerpt": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request…",
-   "topics": [
-    "vulnerabilities",
-    "breaches"
-   ]
-  },
-  {
-   "title": "AI Inference Providers Failed to Detect Hacking and Prompt Theft, Says Dragos",
-   "url": "https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T12:16:20Z",
-   "excerpt": "Dragos uncovered undetected intrusions at three AI inference providers using nearly two million prompts sent to AI services.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Call center operator gets 8 years for helping scam 30,000 Americans",
-   "url": "https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T12:02:23Z",
-   "excerpt": "A Peruvian call center operator was sentenced to eight years in prison for helping steal millions of dollars from over 30,000 Spanish-speaking US residents in a years-long government-impersonation fraud scheme. …",
-   "topics": [
-    "phishing"
-   ]
-  },
-  {
-   "title": "Humans Have Rights. Machines Do Not.",
-   "url": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-11-23T12:00:54Z",
-   "excerpt": "This essay originally appeared in Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-11-23T12:00:00Z",
-   "excerpt": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assure (SpamExperts)…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "BadBox 3.0 Ad Fraud Operation Generating 40 Billion Daily Bid Requests Disrupted",
-   "url": "https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T11:44:18Z",
-   "excerpt": "Backdoors on low-cost consumer devices served modules for ad fraud and for turning devices into residential proxies.",
-   "topics": [
-    "phishing",
-    "malware"
    ]
   }
  ]
