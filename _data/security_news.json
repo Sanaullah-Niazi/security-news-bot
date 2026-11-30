@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:14:51Z",
+ "updated": "2026-11-30T16:54:06Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,298 @@
   }
  ],
  "items": [
+  {
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-11-30T16:45:00Z",
+   "excerpt": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "topics": [
+    "breaches",
+    "ai"
+   ]
+  },
+  {
+   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/33556",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-11-30T16:34:34Z",
+   "excerpt": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit…",
+   "topics": [
+    "malware"
+   ]
+  },
+  {
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T16:20:14Z",
+   "excerpt": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. …",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T16:02:56Z",
+   "excerpt": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS…",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-11-30T15:55:00Z",
+   "excerpt": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T15:16:38Z",
+   "excerpt": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some…",
+   "topics": [
+    "vulnerabilities",
+    "phishing",
+    "breaches",
+    "malware"
+   ]
+  },
+  {
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T15:01:11Z",
+   "excerpt": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents…",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-11-30T15:00:00Z",
+   "excerpt": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+   "topics": []
+  },
+  {
+   "title": "Japan’s JERA power company says it was hacked",
+   "url": "https://therecord.media/japan-jera-cyberattack-energy",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-11-30T13:30:00Z",
+   "excerpt": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Czechia suspends government portals, digital ID service after cyberattack",
+   "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-11-30T13:15:00Z",
+   "excerpt": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+   "topics": []
+  },
+  {
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T13:08:08Z",
+   "excerpt": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. …",
+   "topics": []
+  },
+  {
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T12:39:54Z",
+   "excerpt": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. …",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T12:23:02Z",
+   "excerpt": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T12:04:14Z",
+   "excerpt": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat…",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Reclaiming AI for the Public Good",
+   "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2026-11-30T12:03:29Z",
+   "excerpt": "This essay originally appeared as part of a round table discussion in The MIT Press. How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good…",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+   "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-11-30T12:00:00Z",
+   "excerpt": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption.",
+   "topics": []
+  },
+  {
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T11:24:10Z",
+   "excerpt": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. …",
+   "topics": []
+  },
+  {
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T10:43:14Z",
+   "excerpt": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T10:10:14Z",
+   "excerpt": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-11-30T10:02:45Z",
+   "excerpt": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.",
+   "topics": [
+    "phishing",
+    "breaches"
+   ]
+  },
+  {
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-30T08:53:56Z",
+   "excerpt": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T08:51:11Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings…",
+   "topics": [
+    "phishing",
+    "malware",
+    "ai"
+   ]
+  },
+  {
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-11-30T08:22:53Z",
+   "excerpt": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.",
+   "topics": []
+  },
+  {
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-11-30T05:46:07Z",
+   "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as…",
+   "topics": [
+    "vulnerabilities",
+    "phishing"
+   ]
+  },
+  {
+   "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+   "url": "https://isc.sans.edu/diary/33558",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-11-30T02:00:03Z",
+   "excerpt": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "topics": []
+  },
+  {
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-29T15:16:42Z",
+   "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-11-29T14:20:29Z",
+   "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and…",
+   "topics": [
+    "breaches"
+   ]
+  },
   {
    "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
    "url": "https://isc.sans.edu/diary/33544",
@@ -1465,295 +1757,6 @@
    "excerpt": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform.",
    "topics": [
     "breaches"
-   ]
-  },
-  {
-   "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-   "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-24T10:44:49Z",
-   "excerpt": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi.…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-   "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-24T10:44:44Z",
-   "excerpt": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-   "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-24T10:35:04Z",
-   "excerpt": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations.",
-   "topics": []
-  },
-  {
-   "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-   "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-24T08:34:20Z",
-   "excerpt": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-24T06:02:57Z",
-   "excerpt": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems…",
-   "topics": [
-    "vulnerabilities",
-    "ai"
-   ]
-  },
-  {
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-24T06:02:45Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities…",
-   "topics": [
-    "vulnerabilities",
-    "ai"
-   ]
-  },
-  {
-   "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-   "url": "https://isc.sans.edu/diary/33550",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-11-24T02:32:00Z",
-   "excerpt": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of…",
-   "topics": []
-  },
-  {
-   "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-   "url": "https://isc.sans.edu/diary/33552",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-11-24T02:00:04Z",
-   "excerpt": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "topics": []
-  },
-  {
-   "title": "LaLiga hacked: Spain’s top football league confirms theft of fans’ personal data",
-   "url": "https://therecord.media/laliga-hacked-spain-top-professional-league-confirms-cyber-incident",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-11-24T00:00:00Z",
-   "excerpt": "Spain’s professional soccer league LaLiga said Monday hackers stole personal information belonging to fans in a cyberattack affecting its digital services and those of several Spanish clubs.",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "‘Grand Theft Auto VI’ hacker sentenced to seven years, released the same day",
-   "url": "https://therecord.media/gta-vi-hacker-arion-kurtaj-released-on-license",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-11-24T00:00:00Z",
-   "excerpt": "A British cybercriminal who hacked Rockstar Games and leaked footage of Grand Theft Auto VI was sentenced Monday to seven years in prison, and then released on license because of time served.",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-   "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T20:54:51Z",
-   "excerpt": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T20:00:20Z",
-   "excerpt": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. …",
-   "topics": [
-    "breaches",
-    "ai"
-   ]
-  },
-  {
-   "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T19:42:20Z",
-   "excerpt": "Microsoft is warning customers that a security vulnerability in Azure API Management (APIM) Classic tiers was exploited to steal stored API credentials, with Norwegian authorities linking the flaw to cyberattacks against energy companies. …",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-   "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T18:38:40Z",
-   "excerpt": "LaLiga, Spain's top men's football league, disclosed a data breach that exposed personal information belonging to users of its services and those of some affiliated clubs. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-   "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-23T17:45:15Z",
-   "excerpt": "The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to establish…",
-   "topics": [
-    "malware"
-   ]
-  },
-  {
-   "title": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
-   "url": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T16:50:01Z",
-   "excerpt": "A cyberattack disrupted operations at B2B top-up solutions provider GlobeTopper, causing an estimated $2.5 million in lost revenue, while the attacker redeemed digital gift cards worth $70,000. …",
-   "topics": []
-  },
-  {
-   "title": "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms",
-   "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T15:47:40Z",
-   "excerpt": "Microsoft closed an Azure API Management flaw exploited to target secrets at Norwegian energy companies, with other sectors also affected.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi",
-   "url": "https://therecord.media/norway-microsoft-cyberattack-equinor",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-11-23T15:45:00Z",
-   "excerpt": "Norwegian energy companies Equinor and Skagerak Energi were affected by a Microsoft cloud security vulnerability that hackers have exploited to target sensitive credentials, Norway's cybersecurity authorities said.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "'Overwhelming' support leads Trump to lock in Davies for national cyber czar",
-   "url": "https://therecord.media/kirsten-davies-trump-intends-nominate-national-cyber-director",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-11-23T15:14:00Z",
-   "excerpt": "The Pentagon's chief information officer, who has filled in as the acting national cyber director, is the president's likely pick for the full nomination.",
-   "topics": []
-  },
-  {
-   "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-   "url": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-23T15:10:48Z",
-   "excerpt": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door. Sometimes they just use one that's already open. This week's…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "N-able Patches Critical Flaw Discovered After Mail Assure Cyberattack",
-   "url": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T15:06:49Z",
-   "excerpt": "The company has restored access to the affected services and continues to monitor the affected environments.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "AI Agents Are Creating a Shared Responsibility Gap",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T15:00:10Z",
-   "excerpt": "AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manage agent identities…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "phpAfterShell Vulnerability Revives PHP2Shell’s Attack Path",
-   "url": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T13:58:07Z",
-   "excerpt": "If a session overwrite operation is interrupted, an attacker who controls the fresh data could trigger data deserialization and RCE.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-11-23T13:28:45Z",
-   "excerpt": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. …",
-   "topics": []
-  },
-  {
-   "title": "GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw",
-   "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-11-23T13:26:22Z",
-   "excerpt": "Attackers abused a flaw in the GoodCloud remote management service to push malware to devices, and cleaning them requires new firmware.",
-   "topics": [
-    "vulnerabilities",
-    "malware"
-   ]
-  },
-  {
-   "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-   "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-23T13:22:20Z",
-   "excerpt": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-11-23T12:41:04Z",
-   "excerpt": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers. The activity revolves around CVE-2026-84869 (CVSS score: 9.9), a critical ScreenConnect client flaw that allows a guest to…",
-   "topics": [
-    "vulnerabilities"
    ]
   }
  ]
