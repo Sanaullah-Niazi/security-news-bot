@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:21:19Z",
+ "updated": "2026-12-06T14:24:42Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,74 @@
   }
  ],
  "items": [
+  {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-05T20:33:30Z",
+   "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. …",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-05T19:29:11Z",
+   "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. …",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-05T18:48:22Z",
+   "excerpt": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-05T18:12:30Z",
+   "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the…",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-05T17:28:53Z",
+   "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been…",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-05T15:05:15Z",
+   "excerpt": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. …",
+   "topics": [
+    "breaches"
+   ]
+  },
   {
    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
@@ -1717,73 +1785,6 @@
    "published": "2026-12-01T13:13:06Z",
    "excerpt": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this development, we will be publishing a somewhat special series of diaries throughout December, in…",
    "topics": []
-  },
-  {
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-01T13:08:08Z",
-   "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. …",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-01T12:36:27Z",
-   "excerpt": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply…",
-   "topics": [
-    "malware"
-   ]
-  },
-  {
-   "title": "A Three-Point Plan for AI Regulation",
-   "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-01T12:02:04Z",
-   "excerpt": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian. This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Nextgen Healthcare Mirth Connect",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-12-01T12:00:00Z",
-   "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen…",
-   "topics": [
-    "vulnerabilities",
-    "phishing"
-   ]
-  },
-  {
-   "title": "OFFIS DCMTK (DICOM Toolkit)",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-12-01T12:00:00Z",
-   "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "WAGO OS Linux",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-12-01T12:00:00Z",
-   "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The…",
-   "topics": [
-    "vulnerabilities"
-   ]
   }
  ]
 }
