@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:58:48Z",
+ "updated": "2026-12-08T16:42:11Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -39,6 +39,16 @@
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-145693",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
   {
    "cve": "CVE-2026-80326",
    "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
@@ -148,19 +158,497 @@
    "due": "2026-11-28",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
-  },
-  {
-   "cve": "CVE-2026-133323",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
   }
  ],
  "items": [
+  {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T16:41:24Z",
+   "excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T16:29:40Z",
+   "excerpt": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T16:00:00Z",
+   "excerpt": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-08T15:45:00Z",
+   "excerpt": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+   "topics": []
+  },
+  {
+   "title": "California lawmakers push aggressive new AI safety legislation",
+   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-08T15:08:00Z",
+   "excerpt": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T15:02:56Z",
+   "excerpt": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T15:01:11Z",
+   "excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-08T14:47:00Z",
+   "excerpt": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+   "topics": []
+  },
+  {
+   "title": "NYC pension fund says vendor incident exposed member data",
+   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-08T14:41:00Z",
+   "excerpt": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+   "topics": [
+    "ransomware",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+   "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-08T14:40:00Z",
+   "excerpt": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+   "topics": []
+  },
+  {
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T13:29:32Z",
+   "excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.",
+   "topics": []
+  },
+  {
+   "title": "What Apple Knows About Its Users",
+   "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2026-12-08T12:07:27Z",
+   "excerpt": "Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate…",
+   "topics": []
+  },
+  {
+   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "Transnet Port Terminals said a key operating system was taken offline after the attack.",
+   "topics": []
+  },
+  {
+   "title": "Siemens Mendix OIDC Provider",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are…",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938).…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CEFALY Connected",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/*…",
+   "topics": [
+    "vulnerabilities",
+    "phishing"
+   ]
+  },
+  {
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of…",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Siemens Mendix Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Siemens Industrial Edge",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-08T12:00:00Z",
+   "excerpt": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T11:53:13Z",
+   "excerpt": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.",
+   "topics": []
+  },
+  {
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T11:39:46Z",
+   "excerpt": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed…",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T11:35:20Z",
+   "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. …",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T11:20:18Z",
+   "excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T10:50:20Z",
+   "excerpt": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.",
+   "topics": []
+  },
+  {
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T10:49:13Z",
+   "excerpt": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections…",
+   "topics": []
+  },
+  {
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T10:40:24Z",
+   "excerpt": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T10:30:19Z",
+   "excerpt": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T09:57:06Z",
+   "excerpt": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-08T08:57:35Z",
+   "excerpt": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T08:48:17Z",
+   "excerpt": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation…",
+   "topics": []
+  },
+  {
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T08:38:40Z",
+   "excerpt": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T07:44:42Z",
+   "excerpt": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a…",
+   "topics": [
+    "phishing"
+   ]
+  },
+  {
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T07:36:09Z",
+   "excerpt": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" …",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-08T06:10:57Z",
+   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "url": "https://isc.sans.edu/diary/33586",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-12-08T02:00:03Z",
+   "excerpt": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "topics": []
+  },
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-08T01:25:53Z",
+   "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. …",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-07T22:32:02Z",
+   "excerpt": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. …",
+   "topics": [
+    "phishing",
+    "malware"
+   ]
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-07T22:15:18Z",
+   "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. …",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/33584",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-12-07T21:49:52Z",
+   "excerpt": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of…",
+   "topics": []
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-07T20:30:40Z",
+   "excerpt": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. …",
+   "topics": []
+  },
+  {
+   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/33582",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-12-07T20:05:35Z",
+   "excerpt": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose…",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-07T18:25:28Z",
+   "excerpt": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-07T17:50:04Z",
+   "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations…",
+   "topics": [
+    "breaches",
+    "ai"
+   ]
+  },
   {
    "title": "UN Refugee Agency says 660,000 impacted by data breach",
    "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
@@ -170,6 +658,18 @@
    "excerpt": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
    "topics": [
     "breaches"
+   ]
+  },
+  {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-07T16:12:42Z",
+   "excerpt": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's…",
+   "topics": [
+    "vulnerabilities",
+    "ai"
    ]
   },
   {
@@ -309,6 +809,17 @@
    "source_id": "securityweek",
    "published": "2026-12-07T12:00:38Z",
    "excerpt": "Hackers exploited a vulnerability in third-party, open source software to access its systems.",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA advisories",
+   "source_id": "cisa",
+   "published": "2026-12-07T12:00:00Z",
+   "excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)…",
    "topics": [
     "vulnerabilities"
    ]
@@ -1268,523 +1779,6 @@
    "topics": [
     "ransomware"
    ]
-  },
-  {
-   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T12:34:55Z",
-   "excerpt": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These…",
-   "topics": [
-    "vulnerabilities",
-    "phishing",
-    "ai"
-   ]
-  },
-  {
-   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-03T12:25:37Z",
-   "excerpt": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the…",
-   "topics": []
-  },
-  {
-   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T12:23:15Z",
-   "excerpt": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.",
-   "topics": []
-  },
-  {
-   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T12:13:50Z",
-   "excerpt": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-   "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-03T12:07:51Z",
-   "excerpt": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are…",
-   "topics": []
-  },
-  {
-   "title": "Patches Take Weeks, Here's What to Do Until Then",
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T12:03:32Z",
-   "excerpt": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T12:01:49Z",
-   "excerpt": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.",
-   "topics": [
-    "ransomware",
-    "breaches"
-   ]
-  },
-  {
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-12-03T12:00:00Z",
-   "excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-03T11:33:14Z",
-   "excerpt": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. …",
-   "topics": [
-    "ransomware"
-   ]
-  },
-  {
-   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-   "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T10:54:19Z",
-   "excerpt": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T10:32:11Z",
-   "excerpt": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users.",
-   "topics": [
-    "vulnerabilities",
-    "phishing"
-   ]
-  },
-  {
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-03T10:20:08Z",
-   "excerpt": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). …",
-   "topics": []
-  },
-  {
-   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T09:33:45Z",
-   "excerpt": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-03T09:29:48Z",
-   "excerpt": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.",
-   "topics": []
-  },
-  {
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-03T09:08:34Z",
-   "excerpt": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T08:56:46Z",
-   "excerpt": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest…",
-   "topics": [
-    "breaches",
-    "ai"
-   ]
-  },
-  {
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-03T07:25:58Z",
-   "excerpt": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. …",
-   "topics": []
-  },
-  {
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T07:03:36Z",
-   "excerpt": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T06:44:42Z",
-   "excerpt": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-03T05:44:47Z",
-   "excerpt": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary…",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-   "url": "https://isc.sans.edu/diary/33546",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-03T03:17:01Z",
-   "excerpt": "[This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#;39;s Degree in Applied Cybersecurity (BACS) program [1].",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "url": "https://isc.sans.edu/diary/33572",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-03T02:00:03Z",
-   "excerpt": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "topics": []
-  },
-  {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T22:32:39Z",
-   "excerpt": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Flock announces major staff reduction amid ongoing backlash",
-   "url": "https://therecord.media/flock-safety-cameras-layoffs",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-02T21:30:00Z",
-   "excerpt": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-   "topics": []
-  },
-  {
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T21:06:22Z",
-   "excerpt": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. …",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "New TZRat Android malware silently livestreams victims’ screens",
-   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T20:57:23Z",
-   "excerpt": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. …",
-   "topics": [
-    "malware"
-   ]
-  },
-  {
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "url": "https://isc.sans.edu/diary/33570",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-02T20:15:39Z",
-   "excerpt": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and openclaw…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T19:30:57Z",
-   "excerpt": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. …",
-   "topics": [
-    "breaches",
-    "ai"
-   ]
-  },
-  {
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T19:28:48Z",
-   "excerpt": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. …",
-   "topics": [
-    "ransomware",
-    "breaches"
-   ]
-  },
-  {
-   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-   "url": "https://therecord.media/spyware-pegasus-poland-israel",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-02T19:15:00Z",
-   "excerpt": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.",
-   "topics": [
-    "malware"
-   ]
-  },
-  {
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/33562",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-02T19:03:55Z",
-   "excerpt": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new…",
-   "topics": [
-    "vulnerabilities",
-    "ai"
-   ]
-  },
-  {
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-02T18:30:00Z",
-   "excerpt": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
-   "topics": [
-    "ransomware",
-    "breaches"
-   ]
-  },
-  {
-   "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-02T17:55:00Z",
-   "excerpt": "In a joint statement, the NSA, CISA and the Office of the National Cyber Director said multiple AI companies had disclosed discoveries \"that impact the security of some cryptographic systems currently in use.\"",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T17:18:56Z",
-   "excerpt": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T16:06:23Z",
-   "excerpt": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-02T15:45:00Z",
-   "excerpt": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
-   "topics": []
-  },
-  {
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-02T15:30:43Z",
-   "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "source": "Krebs on Security",
-   "source_id": "krebs",
-   "published": "2026-12-02T15:17:48Z",
-   "excerpt": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people…",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-02T14:57:04Z",
-   "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-02T14:40:38Z",
-   "excerpt": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-02T14:24:38Z",
-   "excerpt": "The startup provides a unified platform that secures AI agents across enterprise environments.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-02T14:00:00Z",
-   "excerpt": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-02T13:59:24Z",
-   "excerpt": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-02T13:30:23Z",
-   "excerpt": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-02T13:11:38Z",
-   "excerpt": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted.",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-02T13:05:42Z",
-   "excerpt": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices …",
-   "topics": [
-    "malware"
-   ]
-  },
-  {
-   "title": "Location Detection Using Quantum Mechanics",
-   "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-02T12:04:37Z",
-   "excerpt": "Totally impractical, but interesting: Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam. You and a trusted second party are the…",
-   "topics": [
-    "phishing"
-   ]
-  },
-  {
-   "title": "Defense Critical Infrastructure Community Coordination Guide",
-   "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-   "source": "CISA advisories",
-   "source_id": "cisa",
-   "published": "2026-12-02T12:00:00Z",
-   "excerpt": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide…",
-   "topics": []
   }
  ]
 }
