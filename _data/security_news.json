@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:57:14Z",
+ "updated": "2026-12-12T20:43:31Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,106 @@
   }
  ],
  "items": [
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-12T17:50:56Z",
+   "excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-12T15:16:54Z",
+   "excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. …",
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-12T14:10:19Z",
+   "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond…",
+   "topics": [
+    "phishing",
+    "ai"
+   ]
+  },
+  {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-12T11:48:35Z",
+   "excerpt": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-12T10:53:27Z",
+   "excerpt": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since…",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-12T10:10:06Z",
+   "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second…",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-12T10:06:50Z",
+   "excerpt": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-12T09:44:28Z",
+   "excerpt": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code…",
+   "topics": [
+    "malware"
+   ]
+  },
+  {
+   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2026-12-11T22:06:33Z",
+   "excerpt": "Nice photo. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "topics": []
+  },
   {
    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
    "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -1666,97 +1766,6 @@
    "excerpt": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. …",
    "topics": [
     "ai"
-   ]
-  },
-  {
-   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-   "url": "https://isc.sans.edu/diary/33588",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-08T22:19:54Z",
-   "excerpt": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T21:55:55Z",
-   "excerpt": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. …",
-   "topics": []
-  },
-  {
-   "title": "UK unveils rules to ban children under 16 from social media starting in May",
-   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-08T21:30:00Z",
-   "excerpt": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-   "topics": []
-  },
-  {
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T20:55:48Z",
-   "excerpt": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. …",
-   "topics": []
-  },
-  {
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T19:55:16Z",
-   "excerpt": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. …",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T19:34:56Z",
-   "excerpt": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight…",
-   "topics": []
-  },
-  {
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T19:03:53Z",
-   "excerpt": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. …",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-08T18:58:50Z",
-   "excerpt": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T16:41:24Z",
-   "excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. …",
-   "topics": [
-    "breaches"
    ]
   }
  ]
