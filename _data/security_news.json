@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:43:31Z",
+ "updated": "2026-12-13T19:55:39Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,38 @@
   }
  ],
  "items": [
+  {
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-13T15:26:13Z",
+   "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. …",
+   "topics": []
+  },
+  {
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "url": "https://isc.sans.edu/diary/33618",
+   "source": "SANS ISC",
+   "source_id": "sans",
+   "published": "2026-12-13T15:02:32Z",
+   "excerpt": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these…",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-13T06:14:43Z",
+   "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber…",
+   "topics": [
+    "phishing"
+   ]
+  },
   {
    "title": "EVE Online data breach exposes players' real-world identities",
    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -1735,37 +1767,6 @@
    "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in…",
    "topics": [
     "vulnerabilities"
-   ]
-  },
-  {
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "url": "https://therecord.media/uk-national-cyber-action-plan",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-09T00:00:00Z",
-   "excerpt": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic…",
-   "topics": []
-  },
-  {
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T22:56:57Z",
-   "excerpt": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). …",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-08T22:26:09Z",
-   "excerpt": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. …",
-   "topics": [
-    "ai"
    ]
   }
  ]
