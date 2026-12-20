@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:46:26Z",
+ "updated": "2026-12-20T10:49:40Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,50 @@
   }
  ],
  "items": [
+  {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-19T15:26:32Z",
+   "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens…",
+   "topics": [
+    "vulnerabilities",
+    "malware",
+    "ai"
+   ]
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-19T15:17:34Z",
+   "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-19T12:58:06Z",
+   "excerpt": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-19T12:24:27Z",
+   "excerpt": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+   "topics": []
+  },
   {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -1752,49 +1796,6 @@
    "topics": [
     "breaches",
     "ai"
-   ]
-  },
-  {
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/33628",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-16T00:11:40Z",
-   "excerpt": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-   "topics": []
-  },
-  {
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-15T20:53:52Z",
-   "excerpt": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-15T20:00:03Z",
-   "excerpt": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. …",
-   "topics": [
-    "malware",
-    "ai"
-   ]
-  },
-  {
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-15T19:31:00Z",
-   "excerpt": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "topics": [
-    "phishing"
    ]
   }
  ]
