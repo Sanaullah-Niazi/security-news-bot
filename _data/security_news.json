@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:12:26Z",
+ "updated": "2026-12-26T11:40:20Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,101 @@
   }
  ],
  "items": [
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-26T08:47:44Z",
+   "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026…",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-26T06:46:11Z",
+   "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the…",
+   "topics": []
+  },
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-25T22:10:54Z",
+   "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII…",
+   "topics": [
+    "phishing"
+   ]
+  },
+  {
+   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2026-12-25T22:01:41Z",
+   "excerpt": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+   "topics": []
+  },
+  {
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-25T18:28:52Z",
+   "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and…",
+   "topics": []
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-25T17:19:21Z",
+   "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-25T15:53:47Z",
+   "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-25T15:21:32Z",
+   "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. …",
+   "topics": [
+    "malware"
+   ]
+  },
+  {
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-25T12:33:46Z",
+   "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+   "topics": [
+    "vulnerabilities",
+    "breaches",
+    "malware"
+   ]
+  },
   {
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "url": "https://isc.sans.edu/diary/33654",
@@ -1684,97 +1779,6 @@
    "topics": [
     "breaches"
    ]
-  },
-  {
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-19T12:58:06Z",
-   "excerpt": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-19T12:24:27Z",
-   "excerpt": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
-   "topics": []
-  },
-  {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-19T07:23:54Z",
-   "excerpt": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-19T06:57:04Z",
-   "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-19T06:49:06Z",
-   "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-18T22:41:27Z",
-   "excerpt": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Friday Squid Blogging: Two Hours of Squid",
-   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-18T22:03:46Z",
-   "excerpt": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk…",
-   "topics": []
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-18T21:11:31Z",
-   "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. …",
-   "topics": []
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-18T20:12:09Z",
-   "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. …",
-   "topics": []
   }
  ]
 }
