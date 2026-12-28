@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:46:59Z",
+ "updated": "2026-12-28T14:15:29Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -161,6 +161,188 @@
   }
  ],
  "items": [
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-28T13:28:56Z",
+   "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. …",
+   "topics": []
+  },
+  {
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "source": "The Record",
+   "source_id": "therecord",
+   "published": "2026-12-28T13:00:00Z",
+   "excerpt": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+   "topics": []
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-28T12:23:41Z",
+   "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. …",
+   "topics": []
+  },
+  {
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T12:15:22Z",
+   "excerpt": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.",
+   "topics": [
+    "breaches",
+    "ai"
+   ]
+  },
+  {
+   "title": "Backdoor in Debian Linux",
+   "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2026-12-28T12:03:41Z",
+   "excerpt": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root.…",
+   "topics": [
+    "malware"
+   ]
+  },
+  {
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T09:57:23Z",
+   "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+   "topics": []
+  },
+  {
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T09:04:53Z",
+   "excerpt": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T07:50:08Z",
+   "excerpt": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T07:27:09Z",
+   "excerpt": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28.",
+   "topics": [
+    "vulnerabilities",
+    "ai"
+   ]
+  },
+  {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-28T05:46:55Z",
+   "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "source_id": "securityweek",
+   "published": "2026-12-28T05:41:08Z",
+   "excerpt": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-28T04:34:56Z",
+   "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office…",
+   "topics": [
+    "breaches",
+    "ai"
+   ]
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-28T04:16:20Z",
+   "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-28T03:49:24Z",
+   "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2026-12-28T03:04:29Z",
+   "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file…",
+   "topics": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-27T16:40:59Z",
+   "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. …",
+   "topics": [
+    "breaches"
+   ]
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "source_id": "bleepingcomputer",
+   "published": "2026-12-27T15:37:46Z",
+   "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. …",
+   "topics": [
+    "breaches"
+   ]
+  },
   {
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
    "url": "https://isc.sans.edu/diary/33656",
@@ -1593,188 +1775,6 @@
    "topics": [
     "breaches"
    ]
-  },
-  {
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-21T12:29:54Z",
-   "excerpt": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the…",
-   "topics": [
-    "malware",
-    "ai"
-   ]
-  },
-  {
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-21T12:21:36Z",
-   "excerpt": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/33644",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-21T12:07:47Z",
-   "excerpt": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-   "topics": []
-  },
-  {
-   "title": "Meta Spies on Muse Conversations",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "source": "Schneier on Security",
-   "source_id": "schneier",
-   "published": "2026-12-21T12:02:10Z",
-   "excerpt": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that enables Muse to share your interests with…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-21T11:38:02Z",
-   "excerpt": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. …",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-21T11:30:25Z",
-   "excerpt": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and…",
-   "topics": [
-    "phishing",
-    "malware"
-   ]
-  },
-  {
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-21T11:30:00Z",
-   "excerpt": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the…",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-21T11:17:50Z",
-   "excerpt": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-21T10:40:10Z",
-   "excerpt": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.",
-   "topics": [
-    "vulnerabilities",
-    "breaches"
-   ]
-  },
-  {
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-21T09:50:31Z",
-   "excerpt": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-21T08:37:18Z",
-   "excerpt": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.",
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-   "source": "SecurityWeek",
-   "source_id": "securityweek",
-   "published": "2026-12-21T08:26:35Z",
-   "excerpt": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.",
-   "topics": [
-    "breaches"
-   ]
-  },
-  {
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-21T07:27:23Z",
-   "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of…",
-   "topics": [
-    "phishing"
-   ]
-  },
-  {
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "source": "BleepingComputer",
-   "source_id": "bleepingcomputer",
-   "published": "2026-12-21T03:53:54Z",
-   "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/33642",
-   "source": "SANS ISC",
-   "source_id": "sans",
-   "published": "2026-12-21T02:05:17Z",
-   "excerpt": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "topics": []
-  },
-  {
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-20T16:43:00Z",
-   "excerpt": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-   "topics": []
-  },
-  {
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-   "source": "The Record",
-   "source_id": "therecord",
-   "published": "2026-12-20T16:22:00Z",
-   "excerpt": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-   "topics": []
   }
  ]
 }
