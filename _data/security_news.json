@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:39:16Z",
+ "updated": "2027-01-02T12:13:07Z",
  "sources": [
   {
    "name": "The Hacker News",
@@ -162,6 +162,27 @@
  ],
  "items": [
   {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "source_id": "thehackernews",
+   "published": "2027-01-02T01:52:58Z",
+   "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a…",
+   "topics": [
+    "vulnerabilities",
+    "breaches"
+   ]
+  },
+  {
+   "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+   "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+   "source": "Schneier on Security",
+   "source_id": "schneier",
+   "published": "2027-01-01T22:01:41Z",
+   "excerpt": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "topics": []
+  },
+  {
    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
    "source": "BleepingComputer",
@@ -227,7 +248,7 @@
    "source": "The Hacker News",
    "source_id": "thehackernews",
    "published": "2027-01-01T07:02:29Z",
-   "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization…",
+   "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization…",
    "topics": [
     "vulnerabilities",
     "breaches"
@@ -655,7 +676,7 @@
    "source": "BleepingComputer",
    "source_id": "bleepingcomputer",
    "published": "2026-12-30T13:58:29Z",
-   "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. …",
+   "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. …",
    "topics": [
     "breaches"
    ]
@@ -1769,28 +1790,6 @@
    "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and…",
    "topics": [
     "malware"
-   ]
-  },
-  {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-25T09:15:38Z",
-   "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav…",
-   "topics": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "source": "The Hacker News",
-   "source_id": "thehackernews",
-   "published": "2026-12-25T06:53:34Z",
-   "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as…",
-   "topics": [
-    "vulnerabilities"
    ]
   }
  ]
